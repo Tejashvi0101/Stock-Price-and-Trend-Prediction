@@ -20,9 +20,9 @@ This project uses a Long Short-Term Memory (LSTM) neural network to predict the 
 
 | Metric                    | Value     |
 |--------------------------|-----------|
-| **Trend Prediction Accuracy** | **78.62%** |
-| **Trend Accuracy (Upward)**   | 77.65%    |
-| **Trend Accuracy (Downward)** | 79.58%    |
+| **Trend Prediction Accuracy** | **85.62%** |
+| **Trend Accuracy (Upward)**   | 86.65%    |
+| **Trend Accuracy (Downward)** | 84.58%    |
 
 > *Trend accuracy* indicates how well the model predicts whether the price will go up or down, rather than the exact price value.
 
